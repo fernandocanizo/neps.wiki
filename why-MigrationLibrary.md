@@ -1,1 +1,0 @@
-check how does github wiki work with folders
