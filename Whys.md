@@ -1,6 +1,5 @@
 # Whys
 
-A page explaining my process when choosing/writing the different parts that
-compose NEPS.
+Thinking process and explanations about choosings for NEPS.
 
-- [[why/MigrationLibrary]]
+- [[WhyMigrationLibrary]]
